@@ -223,8 +223,8 @@ Lo que más salta a la vista: **no hay ninguna sesión de pierna desde el 29 de 
 gemelo y aductores tienen dos sesiones en total y llevan más de un mes a cero, mientras que espalda y bíceps
 rondan las 9 series semanales y pecho, tríceps y hombro están entre 4,7 y 6.
 
-Aquí los datos detectan el problema pero no la causa: dejé de hacer pierna por una lesión. Sin ese contexto,
-cualquiera que viera solo los números pensaría que me la salto. Quitando la pierna, la parte de arriba sí va bien
+Aquí los datos detectan el problema pero no la causa: dejé de hacer pierna por un desgarro del tendón rotuliano,
+que me curé con fisio y reposo. Sin ese contexto, cualquiera que viera solo los números pensaría que me la salto. Quitando la pierna, la parte de arriba sí va bien
 repartida entre empuje (pecho, tríceps, hombro) y tirón (espalda, bíceps).
 
 ## 5. ¿Qué tal registro los datos?
@@ -246,7 +246,7 @@ corporal y fuerza.
 ## Conclusiones
 
 1. **Constancia buena**: 2-3 entrenos por semana sin fallar ninguna semana desde el 20 de octubre.
-2. **Sin pierna desde el 29 de octubre**, por una lesión. En los datos aparece como el mayor desequilibrio, pero
+2. **Sin pierna desde el 29 de octubre**, por un desgarro del tendón rotuliano. En los datos aparece como el mayor desequilibrio, pero
    la explicación no está en ellos.
 3. **Remo en polea baja estancado** con 45 kg × 12 durante 6 sesiones: toca subir el peso.
 4. **Press banca** progresa por repeticiones con 50 kg; con 10 repeticiones ya toca probar con más peso.
