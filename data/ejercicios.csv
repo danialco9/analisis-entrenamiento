@@ -1,0 +1,21 @@
+ejercicio,grupo,secundarios,equipo,tipo,peso_corporal
+Press banca con barra,Pecho,Tríceps|Hombro,Barra,Compuesto,no
+Press de pecho en máquina,Pecho,Tríceps|Hombro,Máquina,Compuesto,no
+Contractora (pec deck),Pecho,Hombro,Máquina,Aislamiento,no
+Fondos en paralelas para tríceps,Tríceps,Pecho|Hombro,Peso corporal,Compuesto,sí
+Extensión de tríceps con cuerda,Tríceps,,Polea,Aislamiento,no
+Tríceps (variante katana uni),Tríceps,,Polea,Aislamiento,no
+Elevaciones laterales en polea,Hombro,,Polea,Aislamiento,no
+Jalón agarre neutro (triángulo),Espalda,Bíceps,Polea,Compuesto,no
+Remo en polea baja,Espalda,Bíceps,Polea,Compuesto,no
+Remo en T,Espalda,Bíceps|Lumbar,Máquina,Compuesto,no
+Remo unilateral en polea,Espalda,Bíceps,Polea,Compuesto,no
+Curl en polea,Bíceps,,Polea,Aislamiento,no
+Curl de bíceps con mancuernas,Bíceps,Antebrazo,Mancuernas,Aislamiento,no
+Curl martillo inclinado,Bíceps,Antebrazo,Mancuernas,Aislamiento,no
+Curl araña,Bíceps,,Barra Z,Aislamiento,no
+Prensa de piernas,Cuádriceps,Glúteo|Isquios,Máquina,Compuesto,no
+Extensión de cuádriceps,Cuádriceps,,Máquina,Aislamiento,no
+Curl femoral sentado,Isquios,,Máquina,Aislamiento,no
+Aductores en máquina,Aductores,,Máquina,Aislamiento,no
+Elevación de gemelos sentado,Gemelo,,Máquina,Aislamiento,no

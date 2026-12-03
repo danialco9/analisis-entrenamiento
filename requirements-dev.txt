@@ -1,0 +1,7 @@
+-r requirements.txt
+ipykernel
+matplotlib>=3.8
+nbconvert
+nbformat
+pytest>=8
+ruff
