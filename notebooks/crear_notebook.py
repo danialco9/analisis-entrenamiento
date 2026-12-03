@@ -81,10 +81,10 @@ datos.incidencias
 md("""
 Hay dos tipos de problema:
 
-- **Dos sesiones sin rutina.** Son las dos primeras, cuando aún no tenía las rutinas creadas en la app. Les asigno
-  la rutina cuyos ejercicios más se parecen (índice de Jaccard) y lo dejo marcado con `rutina_inferida`.
-- **Cinco series a 0 kg en máquinas de pierna.** En una máquina no se puede mover 0 kg, así que son series que
-  apunté sin poner el peso. No cuentan para las métricas de fuerza.
+- **Dos sesiones sin rutina.** Son las dos primeras. Les asigno la rutina cuyos ejercicios más se parecen
+  (índice de Jaccard) y lo dejo marcado con `rutina_inferida`.
+- **Cinco series a 0 kg en máquinas de pierna.** En una máquina no se puede mover 0 kg, así que lo más probable es
+  que las apuntara sin poner el peso. No cuentan para las métricas de fuerza.
 
 En los fondos sí es normal ver 0 kg, porque se hacen con el propio cuerpo. Ahí sumo mi peso corporal del último
 pesaje para que la carga sea real.
@@ -117,8 +117,8 @@ consulta(con, "constancia")["dias_desde_anterior"].describe()[["50%", "max"]]
 
 md("""
 Desde el 20 de octubre entreno **2 o 3 días por semana sin fallar ninguna semana**, y lo normal es que pasen 2 días
-entre un entreno y el siguiente. El único hueco grande son los 21 días entre el 29 de septiembre y el 20 de octubre,
-que coincide con cuando empecé a usar la app: es un hueco en el registro, no necesariamente en el gimnasio.
+entre un entreno y el siguiente. El único hueco grande son los 21 días entre el 29 de septiembre y el 20 de octubre.
+Ojo, es un hueco en el registro, no necesariamente en el gimnasio.
 """)
 
 py("""
@@ -164,11 +164,14 @@ estanc
 md("""
 Lo que veo:
 
-- **Remo en polea baja: estancado.** Llevo 6 sesiones seguidas con 45 kg × 12. Como hago las 12 repeticiones
-  todas las veces, parece más que no he subido el peso que que no pueda con más.
+- **Remo en polea baja: estancado.** Llevo 6 sesiones seguidas con 45 kg × 12. Como saco las 12 repeticiones
+  todas las veces, lo más probable es que pueda con más y simplemente no haya subido el peso.
 - **Press banca: mejoro con repeticiones, no con peso.** Siempre 50 kg, pero he pasado de 7-8 repeticiones a 10.
   Es progresión (el 1RM estimado sube un 5 %), aunque más lenta que en el resto.
-- **Contractora, jalón y press en máquina** son los que más tiran: entre un 14 % y un 35 % más que al principio.
+- **Jalón (+22 %) y remo en T (+19 %)** son los que mejor van de los seis que más repito: siguen marcando récord
+  en la última sesión. El remo en polea baja sube más en total (+29 %), pero todo en las tres primeras sesiones. Fuera de esos seis, la contractora sube un 35 % y el press en máquina un 14 %.
+  Las extensiones de tríceps y las elevaciones laterales salen con mejoras enormes, pero es porque empecé con
+  muy poco peso, no hay que leerlas igual.
 - **Curl en polea**: 3 sesiones sin récord, pero porque subí de 27 a 29,5 kg y bajé repeticiones. Es normal
   después de subir el peso. Hay que vigilarlo, no es un estancamiento todavía.
 
@@ -216,12 +219,13 @@ consulta(con, "ultimo_dia_por_grupo")
 """)
 
 md("""
-Este es el hallazgo más claro del análisis: **no hay ninguna sesión de pierna registrada desde el 29 de octubre.**
-Cuádriceps, isquios, gemelo y aductores tienen dos sesiones en total y llevan más de un mes a cero, mientras que
-espalda y bíceps rondan las 9 series semanales y pecho, tríceps y hombro están entre 4,7 y 6.
+Lo que más salta a la vista: **no hay ninguna sesión de pierna desde el 29 de octubre.** Cuádriceps, isquios,
+gemelo y aductores tienen dos sesiones en total y llevan más de un mes a cero, mientras que espalda y bíceps
+rondan las 9 series semanales y pecho, tríceps y hombro están entre 4,7 y 6.
 
-Las semanas que entreno, la parte de arriba va bien repartida entre empuje (pecho, tríceps, hombro) y tirón
-(espalda, bíceps). El desequilibrio es arriba contra abajo.
+Aquí los datos detectan el problema pero no la causa: dejé de hacer pierna por una lesión. Sin ese contexto,
+cualquiera que viera solo los números pensaría que me la salto. Quitando la pierna, la parte de arriba sí va bien
+repartida entre empuje (pecho, tríceps, hombro) y tirón (espalda, bíceps).
 
 ## 5. ¿Qué tal registro los datos?
 """)
@@ -242,7 +246,8 @@ corporal y fuerza.
 ## Conclusiones
 
 1. **Constancia buena**: 2-3 entrenos por semana sin fallar ninguna semana desde el 20 de octubre.
-2. **Pierna abandonada**: ninguna sesión registrada desde el 29 de octubre. Es lo primero que hay que corregir.
+2. **Sin pierna desde el 29 de octubre**, por una lesión. En los datos aparece como el mayor desequilibrio, pero
+   la explicación no está en ellos.
 3. **Remo en polea baja estancado** con 45 kg × 12 durante 6 sesiones: toca subir el peso.
 4. **Press banca** progresa por repeticiones con 50 kg; con 10 repeticiones ya toca probar con más peso.
 5. **Volver a apuntar el RIR**, aunque sea en la última serie de cada ejercicio, para que estos análisis

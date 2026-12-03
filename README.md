@@ -16,8 +16,8 @@ los cargo en una base de datos, respondo preguntas con SQL y lo enseño en un da
 Datos del 29/09/2026 al 01/12/2026: 17 entrenos y 258 series de trabajo.
 
 - **Soy constante**: desde el 20 de octubre entreno 2 o 3 días todas las semanas, sin fallar ninguna.
-- **No hay ningún día de pierna registrado desde el 29 de octubre.** Espalda y bíceps tienen unas 9 series por semana;
-  cuádriceps, isquios y gemelo, cero desde hace más de un mes.
+- **No hay ningún día de pierna desde el 29 de octubre**, porque estaba lesionado. Los datos lo marcan como el mayor
+  desequilibrio (espalda y bíceps con unas 9 series por semana, pierna a cero), pero la causa no está en ellos.
 - **Remo en polea baja estancado**: 6 sesiones seguidas con 45 kg × 12.
 - **En press banca progreso por repeticiones y no por peso**: siempre 50 kg, pero de 8 a 10 repeticiones.
 - **Dejé de apuntar el RIR** (repeticiones en reserva) a mediados de noviembre, y sin ese dato no se puede distinguir
