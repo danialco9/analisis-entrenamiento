@@ -6,6 +6,9 @@ Análisis de mis propios entrenamientos de gimnasio. Los datos salen de [Gym Tra
 la app que hice para apuntar los entrenos, y aquí los trato como trataría los datos de cualquier empresa: los limpio,
 los cargo en una base de datos, respondo preguntas con SQL y lo enseño en un dashboard.
 
+**[Ver el dashboard](https://zgvn3rtqcusdu3ybehuuoe.streamlit.app/)**. Si la app lleva tiempo sin visitas, Streamlit
+tarda unos segundos en despertarla.
+
 <p align="center">
   <img src="docs/progresion.png" width="49%" alt="Dashboard: progresión del 1RM estimado de un ejercicio con su tendencia">
   <img src="docs/grupos.png" width="49%" alt="Dashboard: series semanales por grupo muscular y mapa de calor semana a semana">
